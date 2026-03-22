@@ -1,0 +1,9 @@
+[book]
+authors = ["沈奕斐（整理）"]
+language = "zh-CN"
+multilingual = false
+src = "src"
+title = "优势育儿：沈奕斐家庭教育方法论"
+
+[output.html]
+git-repository-url = "https://github.com/syrangg813s7vi/shen-yifei-parenting-wisdom"
